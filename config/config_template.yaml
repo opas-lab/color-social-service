@@ -1,0 +1,18 @@
+log:
+  level: info
+
+api:
+  root_path:
+  docs_url: /docs
+  redoc_url: /redoc
+  timeout: 300
+
+db:
+  uri: changeit
+  create_all: false #Set up automatic creation of data tables
+
+online:
+  heart_beat: 5
+
+store:
+  api_base: changeit

@@ -1,0 +1,8 @@
+fastapi
+fastapi-pagination
+psycopg2-binary
+python-multipart
+pyyaml
+sqlalchemy
+uvicorn
+websockets
